@@ -99,7 +99,7 @@ The scan identified several active addresses, including `192.168.56.104`, `192.1
 ![Figure 2](evidence/IMG_5358.png)
 *Figure 2. Follow-up Nmap scan showing the target host's response and filtered or closed service behaviour.*
 
-![Figure 3](doomsday_evidence/figure-03.png)
+![Figure 3](evidence/IMG_5063.png)
 *Figure 3. Network discovery and interface checks used to confirm the lab subnet and active hosts.*
 
 ## 6. Connectivity Checks
