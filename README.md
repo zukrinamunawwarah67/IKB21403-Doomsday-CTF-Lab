@@ -156,16 +156,16 @@ The exact options varied during the practical as I repeated scans to compare the
 ![Figure 9](evidence/IMG_5371.png)
 *Figure 9. Additional Nmap results used to compare the two Doomsday-related hosts.*
 
-![Figure 10](doomsday_evidence/figure-10.png)
+![Figure 10](evidence/IMG_5370.png)
 *Figure 10. Nmap service and version detection results for the web server.*
 
-![Figure 11](doomsday_evidence/figure-11.png)
+![Figure 11](evidence/IMG_5369.png)
 *Figure 11. Nmap scan output showing the open services identified on the target.*
 
-![Figure 12](doomsday_evidence/figure-12.png)
+![Figure 12](evidence/IMG_5368.png)
 *Figure 12. Detailed service-detection output for the target's SSH, HTTP and POP3 services.*
 
-![Figure 13](doomsday_evidence/figure-13.png)
+![Figure 13](evidence/IMG_5367.png)
 *Figure 13. Additional service scan output used to verify the target's exposed ports.*
 
 ## 8. Web Server Enumeration
