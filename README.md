@@ -264,7 +264,4 @@ Overall, this lab helped me practise the reconnaissance and enumeration stages o
 - DIRB: http://dirb.sourceforge.net/
 - WhatWeb: https://github.com/urbanadventurer/WhatWeb
 - Nikto: https://github.com/sullo/nikto
-
----
-
-**Report note:** This README records only the work supported by the screenshots included in the repository. Add further evidence and update the findings if you complete additional lab stages later.
+  
