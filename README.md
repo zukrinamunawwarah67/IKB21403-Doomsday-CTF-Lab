@@ -147,13 +147,13 @@ The exact options varied during the practical as I repeated scans to compare the
 ![Figure 6](evidence/IMG_5364.png)
 *Figure 6. WhatWeb and directory-enumeration output collected from the web server.*
 
-![Figure 7](doomsday_evidence/figure-07.png)
+![Figure 7](evidence/IMG_5338.png)
 *Figure 7. Directory-enumeration results showing paths discovered on the target web server.*
 
-![Figure 8](doomsday_evidence/figure-08.png)
+![Figure 8](evidence/IMG_5337.png)
 *Figure 8. Further directory-enumeration output, including the phpMyAdmin-related paths.*
 
-![Figure 9](doomsday_evidence/figure-09.png)
+![Figure 9](evidence/IMG_5371.png)
 *Figure 9. Additional Nmap results used to compare the two Doomsday-related hosts.*
 
 ![Figure 10](doomsday_evidence/figure-10.png)
