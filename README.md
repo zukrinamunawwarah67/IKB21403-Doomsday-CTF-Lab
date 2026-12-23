@@ -96,8 +96,10 @@ The scan identified several active addresses, including `192.168.56.104`, `192.1
 ![Figure 1](evidence/IMG_5359.png)
 *Figure 1. Initial Nmap checks against the discovered host on the VirtualBox host-only network.*
 
+
 ![Figure 2](evidence/IMG_5358.png)
 *Figure 2. Follow-up Nmap scan showing the target host's response and filtered or closed service behaviour.*
+
 
 ![Figure 3](evidence/IMG_5357.png)
 *Figure 3. Network discovery and interface checks used to confirm the lab subnet and active hosts.*
@@ -138,15 +140,15 @@ The exact options varied during the practical as I repeated scans to compare the
 
 ### Evidence
 
-![Figure 4](doomsday_evidence/figure-04.jpg)
+![Figure 4](evidence/IMG_5366.png)
 
 *Figure 4. The Doomsday web page opened in Kali Linux, displaying the server synchronisation screen.*
 
-![Figure 5](doomsday_evidence/figure-05.png)
+![Figure 5](evidence/IMG_5365.png)
 
 *Figure 5. Host discovery results showing the active devices found on the `192.168.56.0/24` network.*
 
-![Figure 6](doomsday_evidence/figure-06.png)
+![Figure 3](evidence/IMG_5364.png)
 
 *Figure 6. WhatWeb and directory-enumeration output collected from the web server.*
 
