@@ -93,14 +93,13 @@ The scan identified several active addresses, including `192.168.56.104`, `192.1
 
 ### Evidence
 
-![Figure 1](doomsday_evidence/IMG_5359)
+![Figure 1](evidence/IMG_5359.png)
 *Figure 1. Initial Nmap checks against the discovered host on the VirtualBox host-only network.*
 
-![Figure 2](doomsday_evidence/IMG_5358)
+![Figure 2](evidence/IMG_5358.png)
 *Figure 2. Follow-up Nmap scan showing the target host's response and filtered or closed service behaviour.*
 
 ![Figure 3](doomsday_evidence/figure-03.png)
-
 *Figure 3. Network discovery and interface checks used to confirm the lab subnet and active hosts.*
 
 ## 6. Connectivity Checks
