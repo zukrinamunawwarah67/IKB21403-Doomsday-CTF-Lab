@@ -2,9 +2,13 @@
 ## Doomsday CTF Lab: Network Reconnaissance and Vulnerability Assessment
 
 **Student Name:** Siti Zukrina Munawwarah Binti Zul Azri  
+
 **Student ID:** 52215125652
+
 **Class:** L01-B04  
+
 **Lab platform:** VulnHub – Doomsday  
+
 **Attacker machine:** Kali Linux (VirtualBox)  
 
 ---
