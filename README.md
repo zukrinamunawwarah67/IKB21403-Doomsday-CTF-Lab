@@ -96,10 +96,8 @@ The scan identified several active addresses, including `192.168.56.104`, `192.1
 ![Figure 1](evidence/IMG_5359.png)
 *Figure 1. Initial Nmap checks against the discovered host on the VirtualBox host-only network.*
 
-
 ![Figure 2](evidence/IMG_5358.png)
 *Figure 2. Follow-up Nmap scan showing the target host's response and filtered or closed service behaviour.*
-
 
 ![Figure 3](evidence/IMG_5357.png)
 *Figure 3. Network discovery and interface checks used to confirm the lab subnet and active hosts.*
@@ -141,43 +139,33 @@ The exact options varied during the practical as I repeated scans to compare the
 ### Evidence
 
 ![Figure 4](evidence/IMG_5366.png)
-
 *Figure 4. The Doomsday web page opened in Kali Linux, displaying the server synchronisation screen.*
 
 ![Figure 5](evidence/IMG_5365.png)
-
 *Figure 5. Host discovery results showing the active devices found on the `192.168.56.0/24` network.*
 
-![Figure 3](evidence/IMG_5364.png)
-
+![Figure 6](evidence/IMG_5364.png)
 *Figure 6. WhatWeb and directory-enumeration output collected from the web server.*
 
 ![Figure 7](doomsday_evidence/figure-07.png)
-
 *Figure 7. Directory-enumeration results showing paths discovered on the target web server.*
 
 ![Figure 8](doomsday_evidence/figure-08.png)
-
 *Figure 8. Further directory-enumeration output, including the phpMyAdmin-related paths.*
 
 ![Figure 9](doomsday_evidence/figure-09.png)
-
 *Figure 9. Additional Nmap results used to compare the two Doomsday-related hosts.*
 
 ![Figure 10](doomsday_evidence/figure-10.png)
-
 *Figure 10. Nmap service and version detection results for the web server.*
 
 ![Figure 11](doomsday_evidence/figure-11.png)
-
 *Figure 11. Nmap scan output showing the open services identified on the target.*
 
 ![Figure 12](doomsday_evidence/figure-12.png)
-
 *Figure 12. Detailed service-detection output for the target's SSH, HTTP and POP3 services.*
 
 ![Figure 13](doomsday_evidence/figure-13.png)
-
 *Figure 13. Additional service scan output used to verify the target's exposed ports.*
 
 ## 8. Web Server Enumeration
