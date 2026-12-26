@@ -225,6 +225,7 @@ At this stage, I had identified the administrator login interface, but I had not
 ### Additional Evidence
 
 ![Figure 18](evidence/IMG_5414.png)
+
 *Figure 18. Administrator account interface displaying the username field and Query Email function.*
 
 ![Figure 19](evidence/IMG_5415.png)
