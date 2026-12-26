@@ -168,6 +168,28 @@ The exact options varied during the practical as I repeated scans to compare the
 ![Figure 13](evidence/IMG_5367.png)
 *Figure 13. Additional service scan output used to verify the target's exposed ports.*
 
+### Additional Service Enumeration
+
+Further investigation was conducted on the discovered hosts to obtain more information about the exposed services.
+
+I performed additional Nmap scans to compare the services available on the Control Server and the Doomsday Server. The results showed that the Control Server at `192.168.56.104` exposed SSH, HTTP and POP3 services. Port `30109/tcp` was also detected during some scans, although Nmap could not identify the service.
+
+The results for port 30109 varied between scans, with different states reported. Therefore, further investigation was required before confirming its purpose.
+
+### Additional Evidence
+
+![Figure 14](evidence/IMG_5422.png)
+*Figure 14. Kali Linux network interface configuration, routing table and host discovery results showing active devices on the host-only network.*
+
+![Figure 15](evidence/IMG_5420.png)
+*Figure 15. Nmap service enumeration results showing the exposed services on 192.168.56.104 and filtered ports on 192.168.56.105.*
+
+![Figure 16](evidence/IMG_5418.png)
+*Figure 16. Service fingerprinting of port 30109 and Nikto security assessment results identifying potential web server configuration issues.*
+
+![Figure 17](evidence/IMG_5419.png)
+*Figure 17. Manual POP3 service investigation and Nmap POP3 capability detection on port 110.*
+
 ## 8. Web Server Enumeration
 
 I opened `http://192.168.56.104` in the Kali browser. The page displayed a screen with the message **“Syncing with server...”** and the heading **“Time until Doomsday device is activated”**. The HTTP page title and the Nmap results identified the site as **The Stheno Corporation**.
@@ -189,6 +211,24 @@ Next, I used DIRB with its common wordlist to look for directories and files tha
 - `/server-status` (returned a forbidden response in the scan)
 
 The scan also listed paths under `/phpmyadmin/`, such as `doc`, `js`, `locale`, `setup`, `sql` and `themes`. These results show which paths were discoverable, but directory discovery by itself does not prove that a vulnerability can be exploited. Each result would need to be checked carefully in the next stage.
+
+### Administrator Login Page Investigation
+
+During further web application investigation, I accessed the administrator login interface associated with the Doomsday environment.
+
+The page displayed an administrator account type and provided a username field with a Query Email function. I also inspected the login interface, which contained username and password fields.
+
+An unsuccessful login attempt returned the message "Username/Password Does not exist". This indicated that the submitted credentials were not accepted by the application.
+
+At this stage, I had identified the administrator login interface, but I had not successfully authenticated or accessed the administrator account.
+
+### Additional Evidence
+
+![Figure 18](evidence/IMG_5414.png)
+*Figure 18. Administrator account interface displaying the username field and Query Email function.*
+
+![Figure 19](evidence/IMG_5415.png)
+*Figure 19. Administrator login interface displaying an unsuccessful authentication attempt.*
 
 ## 9. Basic Web Security Checks
 
